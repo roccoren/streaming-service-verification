@@ -28,7 +28,7 @@ const DISNEY_PUBLIC_CLIENT_TOKEN: &str =
 
 #[derive(Parser, Debug)]
 #[command(
-    name = "nflx-verfication",
+    name = "streaming-service-verification",
     about = "Probe streaming unlock status for Netflix, Disney+, HBO Max, and Amazon Prime Video"
 )]
 struct Args {

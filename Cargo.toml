@@ -1,5 +1,5 @@
 [package]
-name = "nflx-verfication"
+name = "streaming-service-verification"
 version = "0.1.0"
 edition = "2021"
 description = "Netflix Originals / Non-Originals unlock checker"
